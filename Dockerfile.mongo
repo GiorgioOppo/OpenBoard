@@ -12,7 +12,7 @@ COPY scripts/build-mongo-tools.sh /usr/local/bin/build-mongo-tools.sh
 RUN sh /usr/local/bin/build-mongo-tools.sh
 
 # Preserve the 8.0 server format, initialization and administration binaries.
-FROM mongo:8.0.34-noble@sha256:c2d54fddfb3738fb27fe117f51692e3f44e640a3e7aeb8da3937ee9cd33a650b AS patched
+FROM mongo:8.0.40-noble@sha256:6fe1fa3359df93c70add59458a3b799dfb9bed3354909ce77d8026227986248e AS patched
 RUN apt-get update \
     && apt-get upgrade -y --no-install-recommends \
     && rm -rf /var/lib/apt/lists/*
